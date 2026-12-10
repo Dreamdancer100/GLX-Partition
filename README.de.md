@@ -124,6 +124,21 @@ Support: **info@glx-tools.de**
 
 ---
 
+<!-- glx-family:start -->
+## 🧭 Die GLX Programmfamilie
+
+GLX Partition gehört zu diesen GLX Programmgruppen:
+
+**Windows-Systemwerkzeuge** · [Gruppe anzeigen](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-windows-system&type=repositories)
+- [GLX System Cleaner](https://github.com/Dreamdancer100/GLX-System-Cleaner) – sichere Bereinigung für Windows und Browser
+- [GLX Task Pro](https://github.com/Dreamdancer100/GLX-Task-Pro) – Startleiste und Pop-up-Startmenü für Windows
+- [GLX Burn](https://github.com/Dreamdancer100/GLX-Burn) – Brennen, ISO, bootfähige USB-Sticks und Medien umwandeln
+
+🔎 [Alle GLX Programme auf GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
+<!-- glx-family:end -->
+
+---
+
 ## 📄 Lizenz
 
 Copyright © 2026 GLX Tools – Gordon Lehmann. Alle Rechte vorbehalten.  
