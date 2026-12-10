@@ -104,6 +104,126 @@ Overwrite partitions and whole disks with zeros, ones, random data, according to
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+GLX Partition has **7 menus** (General, View, Disk, Partition, Tools, Backup, Help) plus a disk map with all disks and partitions. Every change is queued first and carried out with **Apply changes**; until then you can **Undo** (Ctrl+Z) or **Discard**.
+
+### 💽 File systems
+
+| Purpose | File systems |
+|---|---|
+| Windows | NTFS, ReFS (Windows Pro for Workstations and Server only) |
+| USB sticks, memory cards, older devices | exFAT, FAT32 (also above 32 GB), FAT16 (up to 4 GB) |
+| Linux | Ext2, Ext3, Ext4, Linux swap (created with its own engine) |
+
+- Partition types you can set (type ID): 8 types on GPT, e.g. Windows data, EFI system partition, Linux data, Apple HFS+ and Apple APFS; 11 types on MBR, e.g. NTFS/exFAT, FAT32, Linux, FreeBSD and Apple HFS+.
+- GLX Partition formats USB sticks directly without Windows disk management, NTFS too, with its own engine.
+
+### 🧩 Partition
+
+<details>
+<summary><b>Show all partition commands</b></summary>
+
+- Format, delete, resize, extend (also with space from the neighbour), move, align, split, copy, merge
+- Change drive letter, label, serial number and type ID
+- Set active, hide, convert between primary and logical
+- Change file system or cluster size without losing data; convert FAT to NTFS
+- Check file system, optimize drive, surface test
+- Recover files, wipe partition, back up this partition
+- Open in GLX Explorer or Windows Explorer, properties
+- On free space: create partition or volume
+
+</details>
+
+### 🗄️ Disk
+
+- Initialize disk, **convert to GPT or MBR** (with all data)
+- **Copy disk**, **move Windows to another disk** (e.g. a new SSD)
+- Recover partitions, align all partitions
+- Convert **dynamic disks** to basic disks (without data loss) and back
+- **Rebuild the MBR**, delete all partitions, take disk offline, write protection
+- Detach virtual disk, health (SMART), surface test, sector view, properties
+
+### 🧹 Secure wipe (5 methods)
+
+| Method | Passes |
+|---|---|
+| Zeros | 1 |
+| Ones | 1 |
+| Random data | 1 |
+| DoD 5220.22-M | 3, the last one is read back and verified |
+| Gutmann | 35 |
+
+Works on partitions, whole disks and volumes on dynamic disks.
+
+### 🛠️ Tools
+
+- **GLX Explorer** (Ctrl+E): its own file manager with one or two panes, fast copy engine with progress, speed, time left and comparison with the original, also for network drives (\\\\Server\\Share)
+- Create and attach **virtual disks** (VHD and VHDX)
+- Check file system, optimize drive, **health (SMART)**
+- **Space analyzer**, **drive benchmark**, surface test, sector view
+- **Recover files** (NTFS, FAT, exFAT) and **recover partitions**
+- **Create rescue medium**
+
+### 💾 Backup
+
+| Area | Options |
+|---|---|
+| What to back up | Folders and files, partition, Windows system (open files too, via shadow copy) |
+| Type | Full, incremental, differential |
+| Target | another disk, USB disk, network drive |
+| Server (6 kinds) | GLX Partition console (your own server), SFTP (SSH), FTPS, FTP, WebDAV, Nextcloud |
+| Protection | AES-256 encryption with a password, compression |
+| Schedule (6 kinds) | manual only, daily, weekly, monthly (1st to 28th), at sign-in, at sign-out |
+| Clean-up | old versions after an adjustable number |
+
+- **Backup Explorer**: look inside a backup and restore single files
+- **Verify backup**: every file is compared with its checksum
+- **Sync folders**: keep two folders on the same state
+- Keeps running in the background, progress with speed and time left in the notification area next to the clock
+- **GLX Backup**: its own program window with all backups at a glance (source, target, type, schedule, next run, last result)
+- Restoring always works, even after the trial has ended
+
+### 🚑 Rescue and recovery
+
+- **Rescue medium** in 3 ways: ISO file, USB stick or a **"GLX Partition Rettung"** entry in the boot menu when the PC starts (no stick needed)
+- Boots with UEFI, Secure Boot and older BIOS
+- 4 areas in the rescue system: restore **backups**, edit **partitions**, **recover data**, copy **files** with two panes (F5 copy, F6 move, F7 new folder, F2 rename, Del delete)
+- Design in the rescue system: GLX Neon or Light
+
+### 🌐 Backup console on your own server
+
+- Shows the backups of **all your PCs** in one place in the browser, e.g. in GLX Browser, Chrome, Edge or Firefox: when the last backup ran, whether there were errors and how much space is used
+- Small PHP application (PHP 8 and SQLite), GLX Partition sets it up itself via SSH
+- Server kinds: **Proxmox** (its own Debian container with Apache and PHP), **Linux server**, **Windows server** or an existing web server
+- Every connected PC sends a report after each backup
+
+### 🧭 Setup assistant (4 steps)
+
+Check all disks for errors, set up rescue at PC start, create rescue medium, install the backup console on your own server. Completed steps get a green check mark with the date.
+
+### 🎨 Designs, languages and settings
+
+- **12 designs:** GLX Neon, Dark, Light, Black, Ocean, Forest, Sunset, Ruby, Sand, Lavender, Silbermuschel, High Contrast
+- **2 languages:** German and English
+- **7 settings pages:** Design, Language, Background and Windows, Backup, Server, License, Updates
+- Keep running in the notification area, start with Windows, show the main window at start or not
+- **"GLX Partition"** entry in the right-click menu of drives in Explorer (Open, Properties, Health)
+- Height of the disk map (15 to 70 %) and the partition boxes (36 to 160 px, also with Ctrl and the mouse wheel)
+- Built-in help with search (F1), update check
+
+### 🔑 Trial and license
+
+- **14 days** of all features for free
+- After that, all **partition features stay free for good**
+- The full version includes backup, folder sync, copying partitions and disks, moving Windows, recovery and the rescue medium
+- Unlock with a GLX token sent by email after buying at glx-tools.de
+
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - Windows 10 or Windows 11 (64-bit)
